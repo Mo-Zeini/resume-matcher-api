@@ -65,13 +65,12 @@ COPY app/ ./app/
 COPY data/ ./data/
 
 # --- expose port ---
-# tell Docker that the container listens on port 8000
-# this is the port uvicorn will serve on
+# expose port 8000 for local Docker runs
+# on Render, the PORT env variable overrides this value
 EXPOSE 8000
 
 # --- startup command ---
-# run the FastAPI app with uvicorn
+# use shell form so we can read the PORT environment variable
+# Render injects PORT automatically — we default to 8000 for local Docker
 # --host 0.0.0.0 makes the server accessible from outside the container
-# --port 8000 matches the EXPOSE instruction above
-# --workers 1 keeps memory usage low — sufficient for this use case
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1"]
+CMD uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --workers 1
