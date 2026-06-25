@@ -1,0 +1,33 @@
+# --- core API framework ---
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# --- PDF text extraction ---
+pdfplumber>=0.11.0
+pypdf>=4.2.0
+
+# --- NLP and machine learning ---
+sentence-transformers>=2.7.0
+scikit-learn>=1.4.2
+spacy>=3.8.0
+
+# --- data handling ---
+pandas>=2.2.2
+numpy>=1.26.4
+
+# --- text cleaning ---
+nltk>=3.8.1
+
+# --- file upload support ---
+python-multipart>=0.0.9
+
+# --- logging and utilities ---
+python-json-logger>=2.0.7
+
+# --- testing ---
+httpx>=0.27.0
+pytest>=8.2.0
+
+# --- visualization (for notebook only) ---
+matplotlib>=3.8.4
+seaborn>=0.13.2

@@ -1,0 +1,58 @@
+# ============================================================
+# .dockerignore — files excluded from the Docker build context
+# ============================================================
+# These files are not copied into the Docker image.
+# Keeping the build context small speeds up docker build.
+# ============================================================
+
+# Python cache files — not needed in production
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# virtual environments — dependencies are installed via requirements.txt
+venv/
+env/
+.env/
+.venv/
+
+# Jupyter notebooks — not needed at runtime
+notebooks/
+*.ipynb
+*.ipynb_checkpoints
+
+# test files — not needed in production
+tests/
+*.test.py
+
+# git files — not needed in the container
+.git/
+.gitignore
+.gitattributes
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# documentation files
+README.md
+*.md
+
+# environment variable files — use Docker environment instead
+.env
+.env.local
+.env.production
+
+# temporary files
+*.tmp
+*.log
+tmp/
+logs/

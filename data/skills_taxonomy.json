@@ -1,0 +1,95 @@
+{
+  "programming_languages": [
+    "python", "java", "javascript", "typescript", "c++", "c#", "r", "scala",
+    "go", "rust", "kotlin", "swift", "php", "ruby", "matlab", "sql", "bash",
+    "shell", "perl", "julia", "dart", "elixir", "haskell", "lua"
+  ],
+  "ml_and_ai": [
+    "machine learning", "deep learning", "neural networks", "natural language processing",
+    "nlp", "computer vision", "reinforcement learning", "supervised learning",
+    "unsupervised learning", "transfer learning", "feature engineering",
+    "model evaluation", "hyperparameter tuning", "a/b testing", "data augmentation",
+    "generative ai", "large language models", "llm", "transformers", "bert",
+    "gpt", "diffusion models", "object detection", "image segmentation",
+    "time series forecasting", "anomaly detection", "recommendation systems",
+    "sentiment analysis", "text classification", "named entity recognition",
+    "ner", "speech recognition", "ocr", "explainable ai", "xai",
+    "federated learning", "multi-label classification"
+  ],
+  "ml_frameworks": [
+    "tensorflow", "pytorch", "keras", "scikit-learn", "sklearn", "xgboost",
+    "lightgbm", "catboost", "hugging face", "transformers", "spacy", "nltk",
+    "gensim", "fastai", "mxnet", "jax", "onnx", "opencv", "pillow",
+    "sentence transformers", "langchain", "llamaindex"
+  ],
+  "data_engineering": [
+    "pandas", "numpy", "dask", "spark", "pyspark", "apache kafka", "airflow",
+    "luigi", "prefect", "dbt", "etl", "data pipeline", "data warehouse",
+    "data lake", "hadoop", "hive", "presto", "trino", "flink",
+    "data modeling", "data governance", "data quality", "data lineage"
+  ],
+  "databases": [
+    "postgresql", "mysql", "sqlite", "mongodb", "redis", "elasticsearch",
+    "cassandra", "dynamodb", "bigquery", "snowflake", "redshift", "oracle",
+    "neo4j", "influxdb", "mariadb", "couchdb", "firebase"
+  ],
+  "cloud_platforms": [
+    "aws", "azure", "gcp", "google cloud", "amazon web services",
+    "microsoft azure", "heroku", "digitalocean", "render", "vercel",
+    "cloudflare", "ibm cloud", "alibaba cloud"
+  ],
+  "cloud_services": [
+    "ec2", "s3", "lambda", "ecs", "eks", "sagemaker", "azure ml",
+    "google vertex ai", "cloud functions", "cloud run", "cloud storage",
+    "rds", "aurora", "glue", "athena", "emr", "kinesis"
+  ],
+  "devops_and_mlops": [
+    "docker", "kubernetes", "ci/cd", "jenkins", "github actions", "gitlab ci",
+    "terraform", "ansible", "helm", "mlflow", "kubeflow", "dvc",
+    "weights and biases", "wandb", "neptune", "bentoml", "seldon",
+    "model monitoring", "drift detection", "model versioning",
+    "containerization", "microservices", "infrastructure as code"
+  ],
+  "apis_and_frameworks": [
+    "fastapi", "flask", "django", "rest api", "graphql", "grpc",
+    "spring boot", "express", "node.js", "react", "vue", "angular",
+    "streamlit", "gradio", "celery", "rabbitmq", "kafka"
+  ],
+  "version_control": [
+    "git", "github", "gitlab", "bitbucket", "version control",
+    "code review", "pull request", "branching strategy"
+  ],
+  "data_visualization": [
+    "matplotlib", "seaborn", "plotly", "tableau", "power bi", "looker",
+    "d3.js", "grafana", "kibana", "superset", "metabase", "bokeh"
+  ],
+  "statistics_and_math": [
+    "statistics", "probability", "linear algebra", "calculus",
+    "bayesian inference", "hypothesis testing", "regression analysis",
+    "classification", "clustering", "dimensionality reduction",
+    "pca", "t-sne", "umap", "optimization", "gradient descent"
+  ],
+  "soft_skills": [
+    "communication", "teamwork", "leadership", "problem solving",
+    "critical thinking", "time management", "adaptability", "creativity",
+    "collaboration", "project management", "agile", "scrum", "kanban",
+    "stakeholder management", "presentation skills", "mentoring",
+    "cross-functional collaboration", "attention to detail"
+  ],
+  "tools_and_platforms": [
+    "jupyter", "vs code", "pycharm", "intellij", "jira", "confluence",
+    "slack", "notion", "figma", "postman", "swagger", "linux", "unix",
+    "windows server", "excel", "google sheets", "latex"
+  ],
+  "security": [
+    "cybersecurity", "oauth", "jwt", "ssl", "tls", "encryption",
+    "authentication", "authorization", "penetration testing", "gdpr",
+    "data privacy", "compliance", "zero trust"
+  ],
+  "domains": [
+    "fintech", "healthcare", "e-commerce", "retail", "manufacturing",
+    "logistics", "supply chain", "marketing", "advertising", "gaming",
+    "education", "edtech", "biotech", "energy", "telecommunications",
+    "automotive", "real estate", "insurance", "legal tech"
+  ]
+}

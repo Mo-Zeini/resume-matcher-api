@@ -1,0 +1,49 @@
+# ============================================================
+# docker-compose.yml — Resume vs Job Description Matcher API
+# ============================================================
+# Simplifies local development and testing with Docker.
+#
+# Start:  docker-compose up --build
+# Stop:   docker-compose down
+# Logs:   docker-compose logs -f
+# ============================================================
+
+version: "3.9"
+
+services:
+  resume-matcher-api:
+    # build the image from the Dockerfile in the current directory
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    # name the container for easy reference
+    container_name: resume-matcher-api
+
+    # map port 8000 on the host to port 8000 in the container
+    # access the API at http://localhost:8000
+    ports:
+      - "8000:8000"
+
+    # mount the data directory as a volume so you can update
+    # the skills taxonomy without rebuilding the entire image
+    volumes:
+      - ./data:/app/data
+
+    # environment variables passed into the container
+    environment:
+      - PYTHONUNBUFFERED=1
+      - PYTHONDONTWRITEBYTECODE=1
+
+    # restart policy — restart the container if it crashes
+    # useful for production deployments
+    restart: unless-stopped
+
+    # health check — Docker will periodically call /health
+    # to verify the container is still serving correctly
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s      # check every 30 seconds
+      timeout: 10s       # wait up to 10 seconds for a response
+      retries: 3         # mark unhealthy after 3 consecutive failures
+      start_period: 60s  # give the app 60 seconds to start before checking
